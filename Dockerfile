@@ -1,6 +1,8 @@
-FROM node:14.17.0
+FROM node:14.21.3-bullseye
 
 WORKDIR /app
+
+RUN apt-get update && apt-get upgrade -y && rm -rf /var/lib/apt/lists/*
 
 COPY package.json ./
 RUN npm install

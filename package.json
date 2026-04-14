@@ -7,11 +7,11 @@
     "start": "node app.js"
   },
   "dependencies": {
-    "express": "4.17.1",
-    "lodash": "4.17.19",
-    "minimist": "1.2.5",
+    "express": "4.18.2",
+    "lodash": "4.17.21",
+    "minimist": "1.2.8",
     "jsonwebtoken": "8.5.1",
-    "axios": "0.21.1",
-    "ejs": "3.1.5"
+    "axios": "0.21.4",
+    "ejs": "3.1.10"
   }
 }
